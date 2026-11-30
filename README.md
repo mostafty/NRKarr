@@ -4,6 +4,11 @@
 
 Follow NRK TV series and films, download new episodes automatically, and translate their Norwegian subtitles into the languages you speak.
 
+<p align="center">
+  <img src="docs/screenshots/library.png" alt="The library" width="49%">
+  <img src="docs/screenshots/add-series.png" alt="Adding a series from an NRK link" width="49%">
+</p>
+
 * **Add** a series or film by pasting an NRK TV link or searching by name.
 * **Downloads** new episodes as soon as NRK publishes them, with NRK's Norwegian subtitles.
 * **Translates** those subtitles with an AI into about 50 languages. Choose Norwegian + translation together (great for learning Norwegian) or translation only.
@@ -11,15 +16,45 @@ Follow NRK TV series and films, download new episodes automatically, and transla
 
 A short welcome tour sets everything up on first start.
 
+> **For people who live in Norway.** NRK licenses most of its programmes for viewing in Norway only.
+> Use NRKarr only if you live in Norway, and only for your own personal viewing. Do not use it from abroad
+> (for example through a VPN) or to share NRK's programmes with others.
+
+---
+
+## Screenshots
+
+**Library** – everything you follow, with episodes still waiting for a translation listed on top.
+
+<img src="docs/screenshots/library.png" alt="The library">
+
+**Adding a series** – paste an NRK TV link and choose which episodes to download.
+
+<img src="docs/screenshots/add-series.png" alt="Adding a series from an NRK link">
+
+**Searching NRK** – or find a series or film by name.
+
+<img src="docs/screenshots/search.png" alt="Searching NRK by name">
+
+**A series** – every episode, whether it is on disk, and which subtitle languages it has.
+
+<img src="docs/screenshots/series.png" alt="A series page with episodes and subtitle languages">
+
+**Settings** – translation languages, subtitle style and Jellyfin.
+
+<img src="docs/screenshots/settings.png" alt="Settings for translation and Jellyfin">
+
+**On a phone** – the same app on a small screen.
+
+<p align="center"><img src="docs/screenshots/mobile.png" alt="The library on a phone" width="300"></p>
+
+**Welcome tour** – folders, AI service, languages and subtitle style on first start.
+
 <p align="center">
   <img src="docs/screenshots/welcome.png" alt="Welcome tour" width="32%">
   <img src="docs/screenshots/ai-service.png" alt="Choosing Claude or free models for translation" width="32%">
   <img src="docs/screenshots/languages-and-style.png" alt="Languages and the two subtitle styles" width="32%">
 </p>
-
-> **For people who live in Norway.** NRK licenses most of its programmes for viewing in Norway only.
-> Use NRKarr only if you live in Norway, and only for your own personal viewing. Do not use it from abroad
-> (for example through a VPN) or to share NRK's programmes with others.
 
 ---
 
