@@ -1,5 +1,7 @@
 # NRKarr
 
+**Like Sonarr and Radarr, but for NRK.**
+
 Follow NRK TV series and films, download new episodes automatically, and translate their Norwegian subtitles into the languages you speak.
 
 * **Add** a series or film by pasting an NRK TV link or searching by name.
