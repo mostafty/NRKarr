@@ -1,0 +1,20 @@
+# Start:   docker compose up -d        then open http://localhost:8899
+# Update:  git pull && docker compose up -d --build
+# Settings for this file live in .env (copy .env.example to .env and edit it).
+services:
+  nrkarr:
+    build: .
+    image: nrkarr:local
+    container_name: nrkarr
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8899}:8899"
+    environment:
+      - PUID=${PUID:-1000}
+      - PGID=${PGID:-1000}
+      - TZ=${TZ:-Europe/Oslo}
+    volumes:
+      - ./data:/data                       # settings, database, API keys
+      - ${MEDIA_DIR:-./media}:/media       # your library: Shows/, Movies/ and .staging/ are created inside
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # lets the app reach Jellyfin running on the same computer

@@ -1,0 +1,8 @@
+# Versions known to work together; update deliberately.
+fastapi==0.163.1
+uvicorn==0.54.0
+pydantic==2.14.3
+requests==2.34.2
+pillow==13.0.0
+anthropic==2.8.0
+nrkdownload==3.2.7

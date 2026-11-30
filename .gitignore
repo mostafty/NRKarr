@@ -1,0 +1,7 @@
+data/
+logs/
+venv/
+__pycache__/
+.DS_Store
+media/
+.env

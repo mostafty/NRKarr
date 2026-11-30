@@ -1,0 +1,9 @@
+.git
+data
+media
+logs
+venv
+docs
+**/__pycache__
+**/.DS_Store
+.env
